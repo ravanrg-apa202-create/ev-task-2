@@ -1,0 +1,14 @@
+C:\Users\omarm\source\repos\dayTasks\dayTasks\obj\Debug\net10.0\dayTasks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omarm\source\repos\dayTasks\dayTasks\obj\Debug\net10.0\dayTasks.AssemblyInfoInputs.cache
+C:\Users\omarm\source\repos\dayTasks\dayTasks\obj\Debug\net10.0\dayTasks.AssemblyInfo.cs
+C:\Users\omarm\source\repos\dayTasks\dayTasks\obj\Debug\net10.0\dayTasks.csproj.CoreCompileInputs.cache
+C:\Users\omarm\source\repos\dayTasks\dayTasks\bin\Debug\net10.0\dayTasks.exe
+C:\Users\omarm\source\repos\dayTasks\dayTasks\bin\Debug\net10.0\dayTasks.deps.json
+C:\Users\omarm\source\repos\dayTasks\dayTasks\bin\Debug\net10.0\dayTasks.runtimeconfig.json
+C:\Users\omarm\source\repos\dayTasks\dayTasks\bin\Debug\net10.0\dayTasks.dll
+C:\Users\omarm\source\repos\dayTasks\dayTasks\bin\Debug\net10.0\dayTasks.pdb
+C:\Users\omarm\source\repos\dayTasks\dayTasks\obj\Debug\net10.0\dayTasks.dll
+C:\Users\omarm\source\repos\dayTasks\dayTasks\obj\Debug\net10.0\refint\dayTasks.dll
+C:\Users\omarm\source\repos\dayTasks\dayTasks\obj\Debug\net10.0\dayTasks.pdb
+C:\Users\omarm\source\repos\dayTasks\dayTasks\obj\Debug\net10.0\dayTasks.genruntimeconfig.cache
+C:\Users\omarm\source\repos\dayTasks\dayTasks\obj\Debug\net10.0\ref\dayTasks.dll
